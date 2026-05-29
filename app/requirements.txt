@@ -1,0 +1,8 @@
+Django
+djangorestframework
+drf-spectacular
+psycopg[binary]
+django-mptt
+pytest
+pytest-django
+factory-boy
